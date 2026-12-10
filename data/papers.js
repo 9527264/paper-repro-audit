@@ -160,5 +160,25 @@ window.PAPERS = [
   "notes": "无",
   "annotator": "9527264",
   "date": "2026-11-27"
+ },
+ {
+  "id": "S009",
+  "title": "3000吨双伺服驱动压力机控制系统 设计与同步策略研究",
+  "journal": "硕士论文",
+  "year": "2023",
+  "doi": "无",
+  "paper_type": "实验",
+  "plant": "3000吨双伺服驱动压力机",
+  "ctrl_type": "PID，模糊PID",
+  "m1_model": "2",
+  "m2_deriv": "2",
+  "m3_struct": "2",
+  "m4_params": "1",
+  "m5_simset": "1",
+  "m6_plot": "2",
+  "repro": "能",
+  "notes": "不错的一篇论文，能复现",
+  "annotator": "9527264",
+  "date": "2026-12-10"
  }
 ];
